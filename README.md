@@ -1,5 +1,5 @@
 # AAVAIL revenue forecasting
-Maintainer: Deepanshu. AI-assisted implementation; dataset and assignment guidance from [IBM AAVAIL capstone](https://github.com/aavail/ai-workflow-capstone).
+Maintainer: Deepanshu.Dataset and assignment guidance from [IBM AAVAIL capstone](https://github.com/aavail/ai-workflow-capstone).
 
 Forecast total revenue for the 30 days beginning on a supplied date, for a country or all countries. The historical data is bundled in `data/official.zip` (original course archive).
 
