@@ -1,0 +1,10 @@
+test_api (test_core.Core.test_api) ... skipped 'Flask not installed'
+test_country (test_core.Core.test_country) ... ok
+test_invalid (test_core.Core.test_invalid) ... ok
+test_logging (test_core.Core.test_logging) ... ok
+test_model (test_core.Core.test_model) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.158s
+
+OK (skipped=1)
